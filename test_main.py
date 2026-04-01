@@ -9,7 +9,7 @@ class TestCalculateFunctions(unittest.TestCase):
     def test_empty_list(self):
         with self.assertRaises(ValueError) as context:
             calculate_sum_and_average([])
-        self.assertEqual(str(context.exception), "Dãy số không được rỗng nha.")
+        self.assertEqual(str(context.exception), "Dãy không được rỗng nha.")
 
     def test_negative_numbers(self):
         with self.assertRaises(ValueError):
